@@ -14,4 +14,4 @@ Griffin loves all of his toys but if he brings you a specific one, he probably w
 
 ## Balls
 
-Griffin hasn't been in to chasing balls too much lately. IDK.
+Griffin hasn't been in to chasing balls too much lately - probably because of the puppy. He usually loves them. Give them a try with him, he probably won't chase them out into the grass though. IDK.
