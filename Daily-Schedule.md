@@ -10,7 +10,7 @@ Make sure that his water (upstairs by his food bowl and outside) has some water,
 
 ## Daytime
 
-Griffin is pretty low key during the day. He will take a lot of naps and generally not need too much activity. However, he does love chasing toys so if you want to toss him some of these he will probably have a hecking good time. Don't be worried if he gets tired after 5-10 minutes - this is normal.
+Griffin is pretty low key during the day. He will take a lot of naps and generally not need too much activity. However, he does love chasing toys so if you want to toss him some of these he will probably have a hecking good time. Don't be worried if he gets tired after 5-10 minutes - this is normal. Mostly he will want to be near you and if possible sitting on/near you. It is ok to push him off if you don't want him to sit on you. 
 
 ## Evening
 
