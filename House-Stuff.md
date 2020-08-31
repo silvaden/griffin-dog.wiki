@@ -10,11 +10,11 @@ There are a ton of light switches that do various things... I don't even know wh
 
 To lock the front door, press the "Yale" logo at the top when the door is closed and unlocked.
 
-Watson can open the door in the Master Bedroom Office, so make sure that one stays locked.
+Watson can open the door to outside in the Master Bedroom Office, so make sure that one stays locked. He has escaped and may try again.
 
-Trash day is Monday, so you should have empty trash bins when you arrive.
+Trash day is Monday, so you should have empty trash bins when you arrive. If you don't mind it would be super helpful to pull them back to the area near the back gate in the gravel.
 
-The laundry room has detergent in the cabinet behind the washer.
+The laundry room has detergent in the cabinet behind the washer. The washer and dryer are highly customizable. Feel free to use.
 
 Stain stuff in case of spills is located in the upper cabinet to the left of the laundry room sink. I use the Pre-Spot stuff and it gets basically all stains out of everything.
 
